@@ -1,0 +1,10 @@
+patient_id = input("mã bệnh nhân: ")
+patient_name = input("họ và tên: ")
+celsius = float(input ("nhiệt độ cơ thể: "))
+heart_rate = int(input("nhịp tim: "))
+weight = float(input("cân nặng: "))
+
+print("--KẾT QUẢ CHUẨN HÓA DỮ LIỆU--")
+print(f"mã bệnh nhân: {patient_id}\n nhiệt độ cơ thể: {celsius}\n nhịp tim: {heart_rate}\n cân nặng: {weight}")
+print("---LOG HỆ THỐNG---")
+print(f"mã bệnh nhân: {type(patient_id)}\n nhiệt độ cơ thể: {type(celsius)}\n nhịp tim: {type(heart_rate)}\n cân nặng: {type(weight)}")
